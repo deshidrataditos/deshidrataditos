@@ -9,5 +9,5 @@
     "preview": "node scripts/preview.mjs"
   },
   "engines": { "node": ">=20.19.0" },
-  "devDependencies": { "parse5": "8.0.1" }
+  "devDependencies": { "parse5": "8.1.1" }
 }
